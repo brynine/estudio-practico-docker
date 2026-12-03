@@ -1,0 +1,27 @@
+
+# Archivos de Maven
+target/
+
+# Datos de bases de datos
+data/
+*.mv.db
+*.trace.db
+
+# Variables de entorno y credenciales locales
+.env
+.env.*
+!.env.example
+
+# Registros
+*.log
+
+# Archivos de Windows y macOS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editores
+.vscode/
+.idea/
+*.iml
+

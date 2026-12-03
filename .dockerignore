@@ -1,0 +1,11 @@
+
+.git
+.gitignore
+.vscode
+.idea
+target
+data/
+__MACOSX/
+.DS_Store
+.env
+*.log
